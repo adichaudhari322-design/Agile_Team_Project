@@ -8,7 +8,7 @@ It is designed to manage student activities,event registration and participation
 ## Team Member
 -Pratiksha Bhosale -Team coordinatior
 -Aditya Chaudhari -Frontend Developer
--Sweta Dalimkar-Backend Developer
+-Shweta Dalimkar-Backend Developer
 -Sakshi Dandvate-Database Designer
 -Aditya Dandavate-Testing and Documentation
 ## Tools and Technologies
