@@ -1,18 +1,17 @@
 # Agile_Team_Project
 Mini Project For Agile Practical
-# Agile_Team_Project
-Mini Project For Agile Practical
+
 # Student Activity Management System
-##Project Description
+## Project Description
 This project is developed as part of an Agile Practical assignment.
 It is designed to manage student activities,event registration and participation records.
-##Team Member
+## Team Member
 -Pratiksha Bhosale -Team coordinatior
 -Aditya Chaudhari -Frontend Developer
 -Sweta Dalimkar-Backend Developer
 -Sakshi Dandvate-Database Designer
 -Aditya Dandavate-Testing and Documentation
-##Tools and Technologies
+## Tools and Technologies
 -Github
 -Agile Board
 -MArksdown
@@ -20,7 +19,7 @@ It is designed to manage student activities,event registration and participation
 -Css
 -JAvascript
 -Mysql
-##Branching Strategy
+## Branching Strategy
 -main:Stable project code
 -features/*:
 -feature-login
